@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-label="Access in three steps: request access, get a read-only invite, explore">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060A16"/><stop offset="1" stop-color="#101a36"/></linearGradient>
+  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+</defs>
+<rect width="1280" height="280" rx="22" fill="url(#bg)"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"><rect x="40" y="40" width="360" height="200" rx="18" fill="#0E1630" stroke="#22305A" stroke-width="1.2"/>
+<circle cx="96" cy="96" r="26" fill="url(#g1)"/>
+<text x="96" y="105" text-anchor="middle" font-size="24" font-weight="800" fill="#fff">1</text>
+<text x="138" y="105" font-size="25" font-weight="700" fill="#F1F5F9">Request access</text>
+<text x="72" y="164" font-size="18" fill="#9AA8BF">Use the GitHub form, or</text><text x="72" y="194" font-size="18" fill="#9AA8BF">email or LinkedIn message</text><path d="M408,140 h38" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 7"><animate attributeName="stroke-dashoffset" values="26;0" dur="1.4s" repeatCount="indefinite"/></path><path d="M442,131 l10,9 l-10,9" fill="none" stroke="#A78BFA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="460" y="40" width="360" height="200" rx="18" fill="#0E1630" stroke="#22305A" stroke-width="1.2"/>
+<circle cx="516" cy="96" r="26" fill="url(#g1)"/>
+<text x="516" y="105" text-anchor="middle" font-size="24" font-weight="800" fill="#fff">2</text>
+<text x="558" y="105" font-size="25" font-weight="700" fill="#F1F5F9">Get invited</text>
+<text x="492" y="164" font-size="18" fill="#9AA8BF">A read-only invite arrives</text><text x="492" y="194" font-size="18" fill="#9AA8BF">at your GitHub account</text><path d="M828,140 h38" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 7"><animate attributeName="stroke-dashoffset" values="26;0" dur="1.4s" repeatCount="indefinite"/></path><path d="M862,131 l10,9 l-10,9" fill="none" stroke="#A78BFA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="880" y="40" width="360" height="200" rx="18" fill="#0E1630" stroke="#22305A" stroke-width="1.2"/>
+<circle cx="936" cy="96" r="26" fill="url(#g1)"/>
+<text x="936" y="105" text-anchor="middle" font-size="24" font-weight="800" fill="#fff">3</text>
+<text x="978" y="105" font-size="25" font-weight="700" fill="#F1F5F9">Explore</text>
+<text x="912" y="164" font-size="18" fill="#9AA8BF">Clone, review and evaluate</text><text x="912" y="194" font-size="18" fill="#9AA8BF">VulnSuite</text></g>
+</svg>

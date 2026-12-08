@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-label="Four pillars: post-quantum readiness, vulnerability assessment, monitoring and response, compliance and evidence">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8FAFC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient></defs>
+<rect width="1280" height="620" rx="22" fill="url(#bg)"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"><linearGradient id="pg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0891B2"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+<rect x="24" y="24" width="604" height="274" rx="18" fill="#FFFFFF" stroke="#DCE3F0" stroke-width="1.2"/>
+<clipPath id="c0"><rect x="24" y="24" width="604" height="274" rx="18"/></clipPath>
+<rect x="24" y="24" width="604" height="5" fill="url(#pg0)" clip-path="url(#c0)"/>
+<rect x="54" y="58" width="60" height="60" rx="16" fill="url(#pg0)"/>
+<g transform="translate(84,88)"><circle r="7" fill="none" stroke="#fff" stroke-width="2.6"/><ellipse rx="18" ry="7" fill="none" stroke="#fff" stroke-width="2" transform="rotate(30)"/><ellipse rx="18" ry="7" fill="none" stroke="#fff" stroke-width="2" transform="rotate(-30)"/><circle cx="0" cy="-17" r="2.6" fill="#fff"/></g>
+<text x="132" y="86" font-size="26" font-weight="700" fill="#0B1222">Post-quantum readiness</text>
+<rect x="132" y="98" width="190" height="26" rx="13" fill="none" stroke="url(#pg0)" stroke-width="1.3"/>
+<text x="227" y="116" text-anchor="middle" font-size="13" font-weight="600" fill="#0B1222">FIPS 203 · 204 · 205</text>
+<circle cx="64" cy="174" r="3.5" fill="url(#pg0)"/><text x="80" y="180" font-size="18" fill="#4A5872">Finds RSA and ECC in code, TLS and certificates</text><circle cx="64" cy="204" r="3.5" fill="url(#pg0)"/><text x="80" y="210" font-size="18" fill="#4A5872">Recognises ML-KEM, ML-DSA and SLH-DSA</text><circle cx="64" cy="234" r="3.5" fill="url(#pg0)"/><text x="80" y="240" font-size="18" fill="#4A5872">0–100 readiness score for every asset</text><circle cx="64" cy="264" r="3.5" fill="url(#pg0)"/><text x="80" y="270" font-size="18" fill="#4A5872">CycloneDX CBOM export and CI gate</text><linearGradient id="pg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C3AED"/><stop offset="1" stop-color="#DB2777"/></linearGradient>
+<rect x="652" y="24" width="604" height="274" rx="18" fill="#FFFFFF" stroke="#DCE3F0" stroke-width="1.2"/>
+<clipPath id="c1"><rect x="652" y="24" width="604" height="274" rx="18"/></clipPath>
+<rect x="652" y="24" width="604" height="5" fill="url(#pg1)" clip-path="url(#c1)"/>
+<rect x="682" y="58" width="60" height="60" rx="16" fill="url(#pg1)"/>
+<g transform="translate(712,88)"><circle cx="-4" cy="-4" r="10" fill="none" stroke="#fff" stroke-width="2.8"/><line x1="4" y1="4" x2="14" y2="14" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><path d="M-9,-4 l3,3 l7,-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="760" y="86" font-size="26" font-weight="700" fill="#0B1222">Vulnerability assessment</text>
+<rect x="760" y="98" width="131" height="26" rx="13" fill="none" stroke="url(#pg1)" stroke-width="1.3"/>
+<text x="826" y="116" text-anchor="middle" font-size="13" font-weight="600" fill="#0B1222">Code to cloud</text>
+<circle cx="692" cy="174" r="3.5" fill="url(#pg1)"/><text x="708" y="180" font-size="18" fill="#4A5872">Code, dependencies, cloud, containers, APIs</text><circle cx="692" cy="204" r="3.5" fill="url(#pg1)"/><text x="708" y="210" font-size="18" fill="#4A5872">Reachability: what your app really calls</text><circle cx="692" cy="234" r="3.5" fill="url(#pg1)"/><text x="708" y="240" font-size="18" fill="#4A5872">Attack paths to crown-jewel assets</text><circle cx="692" cy="264" r="3.5" fill="url(#pg1)"/><text x="708" y="270" font-size="18" fill="#4A5872">CVSS × EPSS × criticality × exposure</text><linearGradient id="pg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#0891B2"/></linearGradient>
+<rect x="24" y="322" width="604" height="274" rx="18" fill="#FFFFFF" stroke="#DCE3F0" stroke-width="1.2"/>
+<clipPath id="c2"><rect x="24" y="322" width="604" height="274" rx="18"/></clipPath>
+<rect x="24" y="322" width="604" height="5" fill="url(#pg2)" clip-path="url(#c2)"/>
+<rect x="54" y="356" width="60" height="60" rx="16" fill="url(#pg2)"/>
+<g transform="translate(84,386)"><polyline points="-18,2 -9,2 -5,-10 1,12 6,-4 9,2 18,2" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="132" y="384" font-size="26" font-weight="700" fill="#0B1222">Monitoring and response</text>
+<rect x="132" y="396" width="198" height="26" rx="13" fill="none" stroke="url(#pg2)" stroke-width="1.3"/>
+<text x="231" y="414" text-anchor="middle" font-size="13" font-weight="600" fill="#0B1222">Windows · Linux · WAF</text>
+<circle cx="64" cy="472" r="3.5" fill="url(#pg2)"/><text x="80" y="478" font-size="18" fill="#4A5872">Windows and Linux host monitoring</text><circle cx="64" cy="502" r="3.5" fill="url(#pg2)"/><text x="80" y="508" font-size="18" fill="#4A5872">WAF signals linked to investigations</text><circle cx="64" cy="532" r="3.5" fill="url(#pg2)"/><text x="80" y="538" font-size="18" fill="#4A5872">Two-person approved containment</text><circle cx="64" cy="562" r="3.5" fill="url(#pg2)"/><text x="80" y="568" font-size="18" fill="#4A5872">SOC console with a full audit trail</text><linearGradient id="pg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DB2777"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+<rect x="652" y="322" width="604" height="274" rx="18" fill="#FFFFFF" stroke="#DCE3F0" stroke-width="1.2"/>
+<clipPath id="c3"><rect x="652" y="322" width="604" height="274" rx="18"/></clipPath>
+<rect x="652" y="322" width="604" height="5" fill="url(#pg3)" clip-path="url(#c3)"/>
+<rect x="682" y="356" width="60" height="60" rx="16" fill="url(#pg3)"/>
+<g transform="translate(712,386)"><path d="M-11,-16 h14 l8,8 v24 h-22 z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><path d="M-6,4 l4,4 l8,-9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="760" y="384" font-size="26" font-weight="700" fill="#0B1222">Compliance and evidence</text>
+<rect x="760" y="396" width="131" height="26" rx="13" fill="none" stroke="url(#pg3)" stroke-width="1.3"/>
+<text x="826" y="414" text-anchor="middle" font-size="13" font-weight="600" fill="#0B1222">RBI · CERT-In</text>
+<circle cx="692" cy="472" r="3.5" fill="url(#pg3)"/><text x="708" y="478" font-size="18" fill="#4A5872">RBI Cyber Security Framework mapping</text><circle cx="692" cy="502" r="3.5" fill="url(#pg3)"/><text x="708" y="508" font-size="18" fill="#4A5872">CERT-In incident reporting</text><circle cx="692" cy="532" r="3.5" fill="url(#pg3)"/><text x="708" y="538" font-size="18" fill="#4A5872">ML-DSA-signed, audit-ready PDF reports</text><circle cx="692" cy="562" r="3.5" fill="url(#pg3)"/><text x="708" y="568" font-size="18" fill="#4A5872">773 automated tests passing</text></g>
+</svg>
