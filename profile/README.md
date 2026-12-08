@@ -31,6 +31,8 @@ VulnSuite brings security findings, host activity and cryptographic risk into a 
 ---
 
 ### Access
-The VulnSuite repository is private. Read access is open to security and cryptography practitioners: comment on the LinkedIn announcement or message the maintainer on LinkedIn with your GitHub username, and you'll receive an invite.
+The VulnSuite repository is private. Read access is open to security and cryptography practitioners.
+
+**[➜ Request access](https://github.com/Vulnsuite-org/.github/issues/new?template=request-access.yml)**: fill in a short form while signed in to GitHub, and the invite goes to that account. You can also message the maintainer on LinkedIn with your GitHub username.
 
 Deployment requires environment-specific staging and validation.

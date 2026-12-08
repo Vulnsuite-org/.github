@@ -1,0 +1,46 @@
+name: Request read access to VulnSuite
+description: Ask for read-only access to the private VulnSuite repository.
+title: "Access request: "
+labels: ["access-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The VulnSuite repository is private. Fill in this form and the maintainer will send a read-only invite to the GitHub account that opens this issue.
+        **This issue is public.** Don't include email addresses, phone numbers or anything you don't want others to see.
+  - type: input
+    id: role
+    attributes:
+      label: Your role
+      placeholder: e.g. Security engineer, CISO, cryptography researcher
+    validations:
+      required: true
+  - type: input
+    id: organisation
+    attributes:
+      label: Organisation (optional)
+  - type: dropdown
+    id: interest
+    attributes:
+      label: Main interest
+      options:
+        - Post-quantum cryptography readiness
+        - Vulnerability assessment
+        - Monitoring and response
+        - Compliance (RBI / CERT-In)
+        - All of it
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: What would you like to use or evaluate it for?
+    validations:
+      required: false
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Acknowledgement
+      options:
+        - label: I understand access is read-only and for evaluation, and the code must not be redistributed.
+          required: true
